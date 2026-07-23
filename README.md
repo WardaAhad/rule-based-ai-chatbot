@@ -1,30 +1,30 @@
 # 🤖 Rule-Based AI Chatbot
 
-A simple Rule-Based AI Chatbot developed using Python. This chatbot responds to predefined user inputs using **if-else statements** and continues the conversation until the user types **"bye"**.
+A simple **Rule-Based AI Chatbot** developed using **Python**. This chatbot responds to predefined user inputs using **if-else statements** and continues the conversation until the user types **"bye"**.
 
 ---
 
 ## 📌 Features
 
-- Responds to greetings
-- Answers predefined questions
-- Uses if-else decision-making
-- Runs continuously using a while loop
-- Exits when the user types **bye**
-- Handles unknown inputs gracefully
+- 👋 Responds to greetings
+- 💬 Answers predefined questions
+- 🧠 Uses rule-based logic with if-else statements
+- 🔄 Runs continuously using a while loop
+- 🚪 Exits when the user types **"bye"**
+- ⚠️ Handles unknown inputs gracefully
 
 ---
 
 ## 🛠️ Technologies Used
 
-- Python 3
+- Python 3.x
 
 ---
 
 ## 📂 Project Structure
 
-```
-Rule-Based-AI-Chatbot/
+```text
+rule-based-ai-chatbot/
 │
 ├── chatbot.py
 ├── README.md
@@ -40,16 +40,22 @@ Rule-Based-AI-Chatbot/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/WardaAhad/Rule-Based-AI-Chatbot.git
+git clone https://github.com/WardaAhad/rule-based-ai-chatbot.git
 ```
 
-### 2. Open the Project Folder
+### 2. Navigate to the Project Directory
 
 ```bash
-cd Rule-Based-AI-Chatbot
+cd rule-based-ai-chatbot
 ```
 
-### 3. Run the Chatbot
+### 3. Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 4. Run the Chatbot
 
 ```bash
 python chatbot.py
@@ -59,7 +65,7 @@ python chatbot.py
 
 ## 💬 Sample Output
 
-```
+```text
 ===================================
  Welcome to Rule-Based AI Chatbot
 ===================================
@@ -84,17 +90,34 @@ Bot: Goodbye! Have a nice day.
 
 ## 📷 Screenshot
 
-The output screenshot is available in the **screenshots** folder.
+The chatbot output screenshot is available in the **screenshots** folder.
+
+```
+screenshots/chatbot_output.png
+```
 
 ---
 
 ## 🎯 Learning Outcomes
 
-- Python Basics
-- Control Flow (if-else)
-- While Loop
+Through this project, I learned:
+
+- Python Fundamentals
+- Conditional Statements (if-else)
+- While Loops
 - User Input Handling
 - Rule-Based Artificial Intelligence
+- Basic Conversational Logic
+
+---
+
+## 🚀 Future Improvements
+
+- Add more conversation rules
+- Improve response variety
+- Use a dictionary instead of multiple if-else statements
+- Add Natural Language Processing (NLP)
+- Build a GUI using Tkinter or Streamlit
 
 ---
 
@@ -104,4 +127,10 @@ The output screenshot is available in the **screenshots** folder.
 
 - BS Artificial Intelligence Student
 - AI & Machine Learning Trainee
-- DecodeLabs Artificial Intelligence Internship
+- DecodeLabs Artificial Intelligence Intern
+
+---
+
+## ⭐ Support
+
+If you found this project helpful, please consider giving it a ⭐ on GitHub.
